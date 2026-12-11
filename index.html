@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <div>
+                <h1>Daily Planner</h1>
+                <p>Organize your day, one task at a time.</p>
+            </div>
+            <div class="today" id="today"></div>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="remainingTasks">0</h3>
+                <p>Remaining</p>
+            </div>
+        </section>
+
+        <section class="add-section">
+            <h2>Add New Task</h2>
+
+            <div class="form">
+                <input type="text" id="taskInput" placeholder="Enter your task">
+
+                <input type="time" id="taskTime">
+
+                <select id="taskCategory">
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                </select>
+
+                <select id="taskPriority">
+                    <option value="Low">Low Priority</option>
+                    <option value="Medium">Medium Priority</option>
+                    <option value="High">High Priority</option>
+                </select>
+
+                <button id="addButton">Add Task</button>
+            </div>
+        </section>
+
+        <section class="tasks-section">
+            <h2>Today's Tasks</h2>
+            <div id="taskList"></div>
+        </section>
+
+        <section class="progress-section">
+            <h2>Daily Progress</h2>
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+            <p id="progressText">0% Completed</p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
